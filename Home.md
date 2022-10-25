@@ -2,6 +2,7 @@
 ## Candidates:
 * DataDog
 * NewRelic
+* Grafana Cloud
 * Google Cloud Uptime Checks
 * Azure synthetics
 
@@ -15,18 +16,18 @@
 * send alerts on service recovery notification
 
 Integration:
-OpsGenie
-SericeNow
+* OpsGenie
+* SericeNow
 
 Support checks from Regions:
-EMEA
-LATAM
-AP
-US/Canada
+* EMEA
+* LATAM
+* AP
+* US/Canada
 
 Special requirement:
-Not hosted on Azure
-Cost are predictable (e.g. billed per # of checks)
+* Not hosted on Azure
+* Costs are predictable (e.g. billed per # of checks)
 
 
 ### GCP Uptime checks
@@ -42,6 +43,15 @@ Execution of [Monitoring uptime checks](https://cloud.google.com/monitoring/upti
 Supported following Notification channels:
 
 ![image](https://user-images.githubusercontent.com/17558124/197755318-68b6daee-d28d-40c1-8899-88ddc0ee2d53.png)
+
+
+### NewRelic
+- Does Not support Time of Day scheduling to save costs
+- Does Not support Maintenance windows to correct 'monitoring-based SLIs' 
+- Have 1M check cap on Enterprise subscription (and it is unclear how much does it cost after 1M checks)
+- Does not support OpsGenie - need manual web-hook integrations through new 'Destination' feature
+- Have 10k checks cap in free subscription plan
+- Assertion are complicated because SyntheticChecks and Monitors use different contexts e.g. assertion [if response code !=200 AND latency >3500ms) OR SSL expiry date <30 days) create alert and consider service is DOWN.  
 
 
 
