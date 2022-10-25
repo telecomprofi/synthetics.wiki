@@ -6,7 +6,7 @@
 * Azure synthetics
 
 ## Requirements:
-* # of checks per month: 17760 (2 geo-locations, 5min period) x 50-100 endpoints
+* Number of checks per month: 17760 (2 geo-locations, 5min period) x 50-100 endpoints
 * support IaaC provisioning (terraform)
 * calculates monitored SLI/Error Budget spent and displays as Dashboard
 * allows exclude planned maintenance period from SLI/Error budget burn
