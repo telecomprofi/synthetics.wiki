@@ -29,8 +29,19 @@ Not hosted on Azure
 Cost are predictable (e.g. billed per # of checks)
 
 
-GCP Uptime checks
+### GCP Uptime checks
 
 - Does Not support OpsGenie (there are PagerDuty,PagerDuty sync, Slack, mobile app, Web-hook
+- Pricing - first 1M checks is free (roughly 112 endpoints could be checked every 5min from single locations)
+Execution of Monitoring uptime checks | $0.30/1,000 executions‡ | 1 million executions per Google Cloud project
+-- | -- | --
+extra checks over 1M of free allotments cost $5.38 USD per 17760 checks
+
+
+Execution of [Monitoring uptime checks](https://cloud.google.com/monitoring/uptime-checks/introduction)	$0.30/1,000 executions‡	1 million executions per Google Cloud project
+Supported following Notification channels:
+
+![image](https://user-images.githubusercontent.com/17558124/197755318-68b6daee-d28d-40c1-8899-88ddc0ee2d53.png)
+
 
 
